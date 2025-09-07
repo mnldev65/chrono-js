@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+*{
+    margin: 0 ;
+    padding: 0;
+    font-family: "Open Sans", sans-serif;
+}
+
+body{
+    height: 100vh;
+    background: linear-gradient(120deg, #243b55, #141e30);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1 {
+  color: white;
+  font-size: 4em;
+  margin-bottom: 90px; 
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  margin-top: 10vh;
+}
+
+.relogio{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 250px;;
+    width: 700px;
+    background: transparent;
+    border-radius: 3px;
+    box-shadow: 0 8px 10px rgba(0, 0, 0, .5);
+    margin-top: 5vh;
+    margin-bottom: auto;
+}
+
+.relogio div{
+    height: 210px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background: rgba(5, 5, 5, .9);
+    box-sizing: 5px 5px 15px rgba(0,0,0, .7);
+    border-radius: 7px;
+    letter-spacing: 3px;
+}
+
+.relogio span{
+    font-weight: bolder;
+    font-size: 80px;
+}
+
+.relogio span.tempo{
+    font-size: 25px;
+}
